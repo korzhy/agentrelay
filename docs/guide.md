@@ -1,6 +1,6 @@
 # Agent Relay Quick Start Guide
 
-[Showcase](https://korzhy.github.io/agentrelay/) · [English README](../README.md) · [Русская версия](guide.ru.md) · [Latest release](https://github.com/korzhy/agent-relay-downloads/releases/latest)
+[Showcase](https://korzhy.github.io/agentrelay/) · [English README](../README.md) · [Русская версия](guide.ru.md) · [Latest release](https://github.com/korzhy/agentrelay/releases/latest)
 
 > All screenshots below use a synthetic sample profile (`Primary PRO`, `primary@example.com`) — zero real accounts or emails are shown.
 
@@ -17,7 +17,7 @@
 
 ## Verify the installer
 
-1. Download both `AgentRelaySetup-x64.exe` and `AgentRelaySetup-x64.exe.sha256` from the [same release](https://github.com/korzhy/agent-relay-downloads/releases/latest).
+1. Download both `AgentRelaySetup-x64.exe` and `AgentRelaySetup-x64.exe.sha256` from the [same release](https://github.com/korzhy/agentrelay/releases/latest).
 2. In PowerShell inside the download folder, verify that the downloaded file matches the checksum published in the release:
 
 ```powershell

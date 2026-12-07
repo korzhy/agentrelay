@@ -1,6 +1,6 @@
 # Быстрый старт Agent Relay
 
-[Витрина](https://korzhy.github.io/agentrelay/ru/) · [Русский README](../README.ru.md) · [English version](guide.md) · [Последний релиз](https://github.com/korzhy/agent-relay-downloads/releases/latest)
+[Витрина](https://korzhy.github.io/agentrelay/ru/) · [Русский README](../README.ru.md) · [English version](guide.md) · [Последний релиз](https://github.com/korzhy/agentrelay/releases/latest)
 
 > На всех скриншотах используется синтетический тестовый профиль (`Основной PRO`, `primary@example.com`) — реальные аккаунты и почта не показываются.
 
@@ -17,7 +17,7 @@
 
 ## Проверка установщика
 
-1. Скачайте `AgentRelaySetup-x64.exe` и `AgentRelaySetup-x64.exe.sha256` со страницы [одного и того же релиза](https://github.com/korzhy/agent-relay-downloads/releases/latest).
+1. Скачайте `AgentRelaySetup-x64.exe` и `AgentRelaySetup-x64.exe.sha256` со страницы [одного и того же релиза](https://github.com/korzhy/agentrelay/releases/latest).
 2. Откройте PowerShell в папке загрузки и сверьте скачанный файл с контрольной суммой, опубликованной в релизе:
 
 ```powershell

@@ -2,7 +2,7 @@
 
 Keep working in Codex while Gemini handles a separate task, or connect Codex and Antigravity Desktop chats directly. Agent Relay runs on Windows 10/11 x64.
 
-**[Download for Windows](https://github.com/korzhy/agent-relay-downloads/releases/latest/download/AgentRelaySetup-x64.exe)** · [Quick start](docs/guide.md) · [Showcase](https://korzhy.github.io/agentrelay/?lang=en) · [Русский](README.ru.md)
+**[Download for Windows](https://github.com/korzhy/agentrelay/releases/latest/download/AgentRelaySetup-x64.exe)** · [Quick start](docs/guide.md) · [Showcase](https://korzhy.github.io/agentrelay/?lang=en) · [Русский](README.ru.md)
 
 ## What you can do
 
@@ -13,5 +13,5 @@ Keep working in Codex while Gemini handles a separate task, or connect Codex and
 
 ## Installation and data
 
-- Installs for the current Windows user with .NET 8 included. The installer is unsigned, so SmartScreen may show a warning. [Verify SHA-256](docs/guide.md#verify-the-installer) · [Release history](https://github.com/korzhy/agent-relay-downloads/releases).
+- Installs for the current Windows user with .NET 8 included. The installer is unsigned, so SmartScreen may show a warning. [Verify SHA-256](docs/guide.md#verify-the-installer) · [Release history](https://github.com/korzhy/agentrelay/releases).
 - Background execution requires trust for the project folder. Relay stores task files and diagnostics locally. Prompts, files read by `agy`, and chat messages may be processed by the model providers you use. [Details and troubleshooting](docs/guide.md#data-boundaries--troubleshooting).
