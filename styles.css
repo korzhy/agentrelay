@@ -181,7 +181,7 @@ h1 {
   width: 100%;
   max-width: none;
   height: auto;
-  transform: translateY(-38%);
+  transform: translateY(-12%);
 }
 
 .flow {
@@ -247,7 +247,7 @@ h3 { font-weight: 650; line-height: 1.22; letter-spacing: -.018em; }
 
 .stage-tabs {
   display: grid;
-  grid-template-columns: repeat(6, minmax(0, 1fr));
+  grid-template-columns: repeat(7, minmax(0, 1fr));
   gap: 7px;
   margin-bottom: 12px;
 }
@@ -270,7 +270,7 @@ h3 { font-weight: 650; line-height: 1.22; letter-spacing: -.018em; }
 .stage-frame img {
   width: 100%;
   height: auto;
-  aspect-ratio: 1046 / 653;
+  aspect-ratio: 1116 / 713;
   object-fit: contain;
 }
 
@@ -371,14 +371,16 @@ h3 { font-weight: 650; line-height: 1.22; letter-spacing: -.018em; }
   .brand { gap: 5px; font-size: .95rem; }
   .brand img { width: 28px; height: 28px; }
   h1 { font-size: clamp(2rem, 9.5vw, 2.7rem); text-wrap: pretty; }
-  .hero-crop { aspect-ratio: 523 / 131; }
+  .hero-crop { aspect-ratio: 523 / 206; }
   .hero-crop img {
     width: 200%;
-    transform: translate(-50%, -60%);
+    transform: translate(-15%, -19%);
   }
   .workflow, .workflow-reverse, .release-grid { grid-template-columns: minmax(0, 1fr); gap: 17px; }
   .workflow-reverse .workflow-shot, .workflow-reverse .workflow-copy { grid-column: auto; grid-row: auto; }
-  .stage-tabs { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1px 9px; }
+  .stage-tabs { grid-template-columns: repeat(12, minmax(0, 1fr)); gap: 1px 5px; }
+  .stage-tab { grid-column: span 4; }
+  .stage-tab:nth-child(n+4) { grid-column: span 3; }
 }
 
 @media (max-width: 470px) {
