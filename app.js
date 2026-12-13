@@ -1,4 +1,22 @@
 (() => {
+  const copyTask = document.querySelector(".copy-task");
+  const prompt = document.getElementById("practice-prompt");
+  if (copyTask && prompt) {
+    const label = copyTask.textContent;
+    let reset;
+    copyTask.addEventListener("click", async () => {
+      clearTimeout(reset);
+      try {
+        await navigator.clipboard.writeText(prompt.textContent);
+        copyTask.textContent = copyTask.dataset.copied;
+      } catch {
+        window.getSelection()?.selectAllChildren(prompt);
+        copyTask.textContent = copyTask.dataset.manual;
+      }
+      reset = setTimeout(() => { copyTask.textContent = label; }, 3000);
+    });
+  }
+
   const stage = document.querySelector("[data-stage]");
   if (stage) {
     const img = stage.querySelector("[data-stage-img]");
