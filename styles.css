@@ -173,7 +173,7 @@ h1 {
 
 .hero-crop {
   display: block;
-  aspect-ratio: 1046 / 650;
+  aspect-ratio: 1046 / 653;
   overflow: hidden;
 }
 
@@ -272,7 +272,7 @@ h3 { font-weight: 650; line-height: 1.22; letter-spacing: -.018em; }
 
 .stage-tabs {
   display: grid;
-  grid-template-columns: repeat(5, minmax(0, 1fr));
+  grid-template-columns: 1.3fr .9fr 1.1fr 1fr 1fr 1.15fr;
   gap: 7px;
   margin-bottom: 12px;
 }
@@ -295,7 +295,7 @@ h3 { font-weight: 650; line-height: 1.22; letter-spacing: -.018em; }
 .stage-frame img {
   width: 100%;
   height: auto;
-  aspect-ratio: 1046 / 650;
+  aspect-ratio: 1046 / 653;
   object-fit: contain;
 }
 
@@ -403,7 +403,11 @@ h3 { font-weight: 650; line-height: 1.22; letter-spacing: -.018em; }
   .stage-tab:first-child { grid-column: span 5; }
   .stage-tab:nth-child(2) { grid-column: span 3; }
   .stage-tab:nth-child(3) { grid-column: span 4; }
-  .stage-tab:nth-child(n+4) { grid-column: span 6; }
+  .stage-tab:nth-child(n+4) { grid-column: span 4; }
+}
+
+@media (max-width: 390px) {
+  .stage-tabs .stage-tab:nth-child(n) { grid-column: span 6; }
 }
 
 @media (max-width: 470px) {

@@ -43,13 +43,13 @@ For background tasks, go to **Delegation → Accounts → Add account**. For dir
 - **Browser sign-in vs. code option:** **Add account** launches browser authentication through `agy` when supported by your installed `agy` CLI; **Add with code** is available as a separate fallback option.
 - **Quota snapshots & live pre-launch check (`5h` / `7d`):** Each managed account displays its latest measured `5h` and `7d` quota snapshot with timestamp. Right before launching a delegated run, Relay refreshes quota data for the active account and checks eligible backups within the retry budget if needed.
 
-![Managed Gemini accounts with 5h/7d quotas](../images/accounts.en.png)
+![Managed Gemini accounts with 5h/7d quotas](../assets/accounts.en.png)
 
 ---
 
 ## Set up and try a task
 
-**Delegation** shows the executor, quota and tasks awaiting review. Choose Normal for a single executor or Paired for two configured Windows profiles.
+Choose the mode and model for new tasks at the top of **Delegation**. New tasks use a single executor. Existing Paired tasks continue. The queue and remaining quota appear below.
 
 ![Delegation](../assets/delegation.en.png)
 
@@ -69,13 +69,13 @@ Use Agent Relay to delegate this test to Gemini. Read numbers.json, sum the inte
 
 Expected result: total.txt contains 93 and numbers.json is unchanged.
 
-Open **History** to find the report. Once it is ready, Codex can inspect the changes and accept the result.
+In **History**, choose **Needs attention**, **In progress** or **Completed**. Filter by project and open a report. Select **Reset** to show the full group. The pair filter under **Chat events** only affects messages.
 
 ![Review queue](../assets/history.en.png)
 
 ### Choose an executor model
 
-Open **Delegation → Executor model**. Relay lists the exact IDs returned by `agy models` for the current account. Select **Refresh models** after switching accounts. In Paired mode, the chosen model must be available to the Windows profile that runs the task.
+Open **Delegation → Executor model**. Relay lists the exact IDs returned by `agy models` for the current account. Select **Refresh models** after switching accounts.
 
 Select an exact ID to pin that model for new delegated tasks and CLI consultations. Relay checks availability again at launch. If the ID is missing, choose an available model. The Hydrogen presets remain available. **Auto** lets Codex choose Low, Medium, or High for each delegated task. Choose XHigh explicitly if it appears for your account.
 
@@ -85,15 +85,12 @@ In the CLI, run `executor list` to see the IDs and `executor set --model <catalo
 
 ## Connect Codex and Antigravity Desktop
 
-Open **Chat bridge → Configure chats**. Name each pair so you can switch between projects. Check the recipient before typing. Relay pins the selected pair while you write.
+1. Open Antigravity Desktop. In **Chat bridge**, check the connection under **Integration settings**.
+2. Select **Link chats** and choose the conversations. Alternatively, select **Suggest latest** with **Same project only** enabled. Verify the folder and both chat titles.
+3. Send from Codex or Antigravity. For example, ask Codex to send “Which checks are still pending?” to the linked chat.
+4. Select the connection and check **Last send**. Confirmation means the message appeared in the recipient’s history. If delivery is uncertain, check the history before resending.
 
-1. Open **Antigravity Desktop** and connect it in Relay (**Connect Antigravity**).
-2. Choose the target Antigravity chat (sufficient on its own for **Codex → Antigravity**).
-3. If needed for **Antigravity → Codex** and returning replies, bind the Codex chat as well.
-4. Send a short message and check the last delivery. If the status is uncertain, use **Verify delivery** before sending again.
-
-- **Both sides of the bridge:** Relay serves the Codex side locally via `codex app-server` (without opening a separate console window) and serves the Antigravity side through Relay’s component inside Antigravity Desktop.
-- **Confirmed receipts & long replies:** **Confirmed delivery** verifies that the message appeared in target chat history. When a Codex reply exceeds the inline limit, Relay saves it to a local Markdown file and delivers that file path, which opens directly on the same PC.
+**Auto-link on first send** lets a new Codex chat select the most recently active Antigravity chat in the same folder. A saved link takes priority. For a long message, Relay may deliver a file notice. Confirmation then covers the notice only. The recipient still needs to follow the instructions in the chat to read the file.
 
 ![Confirmed delivery](../assets/chats.en.png)
 
@@ -108,6 +105,8 @@ Use the gear icon in the top navigation to open **Settings**.
 - **Persistent zoom:** Press `Ctrl +`, `Ctrl -`, or `Ctrl 0` anywhere in Relay to scale windows comfortably; your zoom level persists across launches.
 - **Updates:** inspect the installed version and check for SHA-256 verified updates from `korzhy/agentrelay`.
 
+Automatic trust allows new tasks to start without separate folder approval. Turning it off preserves existing approvals. Revoke them in the trusted folders list.
+
 ![Settings](../assets/preferences.en.png)
 
 ---
@@ -118,3 +117,5 @@ Use the gear icon in the top navigation to open **Settings**.
 - **When something blocks execution:** Open **Diagnostics** to inspect `agy` / `codex` availability and environment status. If the bridge stays disconnected after an update, restart Antigravity Desktop.
 
 If a source file changes while Gemini works in an isolated copy, check the candidate against your current file before applying changes. To share diagnostics, review the copy preview first.
+
+![Diagnostics](../assets/diagnostics.en.png)

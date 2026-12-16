@@ -1,8 +1,10 @@
 # Agent Relay
 
-Delegate file changes to Gemini while you keep working in Codex. Review the result in the originating chat. For direct messages, connect named pairs of Codex and Antigravity Desktop chats.
+Delegate file changes to Gemini while you keep working in Codex. Review the result in the originating chat. For direct messages, link Codex and Antigravity Desktop chats by project.
 
 **[Download for Windows 10/11 x64](https://github.com/korzhy/agentrelay/releases/latest/download/AgentRelaySetup-x64.exe)** · [Quick start](docs/guide.md) · [Showcase](https://korzhy.github.io/agentrelay/?lang=en) · [Русский](README.ru.md)
+
+**Version 0.5.32.** Choose the mode and model above the queue. Open History to review reports or Diagnostics to troubleshoot a launch. Setup skips files with matching SHA-256 hashes.
 
 ## What you can do
 
@@ -30,7 +32,7 @@ Expected result: total.txt contains 93 and numbers.json is unchanged.
 
 ## Connect chats by project
 
-Name a pair for each project and check the recipient before typing. If delivery is uncertain, check the message history before sending again.
+Link Codex and Antigravity chats manually or match recent chats in the same project folder. Send a message from the originating chat. Relay confirms when it appears in the recipient’s history.
 
 ![Check the recipient and confirm delivery in the selected pair.](assets/chats.en.png)
 
